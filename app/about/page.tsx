@@ -4,7 +4,7 @@ import React from "react";
 import Link from "next/link";
 import { aboutPageStyles } from "@/lib/dummyStyles";
 
-const email = "malikneha@gmail.com";
+const email = "nehamalik12210@gmail.com";
 
 const interests = [
   "AI/ML",
