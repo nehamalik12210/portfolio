@@ -47,5 +47,4 @@ To run this project on your local machine:
 
 ## 📫 Contact & Links
 
-- **Email**: malikneha2005@gmail.com
 - **LinkedIn**: [Neha Malik](https://www.linkedin.com/in/neha-malik-5918a2258/)
