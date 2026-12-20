@@ -117,7 +117,7 @@ export default function ContactPage() {
           {/* Contact Cards */}
           <div className={contactPageStyles.contactMethodsGrid}>
             <a
-              href="mailto:malikneha@gmail.com"
+              href="mailto:nehamalik12210@gmail.com"
               className={contactPageStyles.contactCard}
             >
               <div className={contactPageStyles.contactIconContainer}>
@@ -138,7 +138,7 @@ export default function ContactPage() {
               <div>
                 <p className={contactPageStyles.contactLabel}>Email</p>
                 <p className={contactPageStyles.contactValue}>
-                  malikneha@gmail.com
+                  nehamalik12210@gmail.com
                 </p>
               </div>
             </a>
@@ -312,10 +312,10 @@ export default function ContactPage() {
           <p className={contactPageStyles.alternativeText}>
             Or email me directly at{" "}
             <a
-              href="mailto:malikneha@gmail.com"
+              href="mailto:nehamalik12210@gmail.com"
               className={contactPageStyles.alternativeLink}
             >
-              malikneha@gmail.com
+              nehamalik12210@gmail.com
             </a>
           </p>
         </div>
